@@ -26,6 +26,9 @@ Mini Vci J2534 Cable for Toyota... [https://www.amazon.com/dp/B07ZCC8QG9?ref=ppx
 
 Instructions say to select “X-Horse M-VCI” from the “setup” pulldown tab. However “X-Horse M-VCI” did not appear in the Techstream/Setup pull-down. So I ran the install.bat file again, but THIS time I ran the installation as administrator (like the instructions say), and the system gave me warnings about virus and unsafe software. That fixed it! “X-Horse M-VCI” then appeared in the pulldown under “Setup” per the instructions.
 
+### Step 27
+I had to hit the round "techstream" shortcut icon, before the proper screen would open for me.
+
 ### “Java Runtime Required” Error Message
 
 Ignore this. Hit “no”.
