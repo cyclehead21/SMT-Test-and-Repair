@@ -57,7 +57,7 @@ Haartz “twill grain” vinyl
 
 #### Stitching
 
-There may be some differences in construction (i.e., heat bonded/melted vs stitched seams). All of the tops I’ve seen limit exposed stitching to the rear glass area. All the other seams are heat bonded. I have confirmed that the Chinese tops (some? all?) have exposed stitched seams throughout the top. This is not as durable and is never done by American manufacturers - as far as I know.
+There are differences in construction (i.e., heat bonded/melted vs stitched seams). All of the American manufactured tops I’ve seen use 100% heat bonded seems on the upper surfaces of the top, and limit exposed stitching to the rear glass area only.  The stitching on American tops is limited to non-critical seams that will not cause the top to split open and leak if they fail.  Chinese tops (some? all?) have exposed stitched seams throughout the top. Stitched seams are not as durable as UV degradation rots the thread, and lets the seam come apart.  
 
 #### Rear Glass Manufacture
 
@@ -69,7 +69,7 @@ Variations in rear glass include the heater strip styles, and the black “maski
 
 #### Rear Glass Installation
 
-The rear glass installation seems to be the major design detail that varies between manufacturers. Robbins, Sierra, Diamondmall, and GAHH all use the same “Robbins perma-lok” rear window design, that has a unique appearance from the outside - the glass is completely flush with the surface of the fabric. The Robbins Permalok style installation has a smaller glass viewing area than EZ-On (for example). The “perma-lok” has a unique plastic ring on the interior surface. The top sold by MR2Heaven appears to be a cheap style of installation, with a glued ring of vinyl securing the glass.
+The rear glass installation is the single major design detail that varies between manufacturers. Robbins, Sierra, Diamondmall, and GAHH all use the same “Robbins perma-lok” rear window design, that has a unique appearance from the outside - the glass is completely flush with the surface of the fabric. The Robbins Permalok style installation has a slightly smaller glass viewing area than EZ-On (for example). The “perma-lok” has a unique plastic ring on the interior surface. The top sold by MR2Heaven appears to be a cheaper style of installation, with a glued ring of vinyl securing the glass.  From studying photos, Kee Auto Tops appears to have the crudest installation, where they glue the raw edge of material directly to the glass, leaving the unfinished fabric edge visible around the perimeter of the window.  EZ-On (from memory) folds the edge of the fabric under before they glue it to the glass, leaving a more finished edge that is not flush with the glass.  GAHH recently started advertising an "all new patented window installation method" called "Ultramaxx".  I have not seen one yet so I can't comment on what they're doing.  
 
 #### Window sizes
 
@@ -79,7 +79,7 @@ EZ-On and some others have a plastic or rubber trim ring around the exterior per
 
 #### Window edge finishing
 
-Sierra appears to glue their glass to a folded edge of material, resulting in a transition from fabric to glass that doesn’t have any plastic trim piece. The glass is recessed below the surface of the fabric by the thickness of the folded fabric. (2026 update: Robbins, Sierra, DiamondMall and GAHH are now ALL using the “perma-lok” system). I don’t have a measurement of the Sierra exposed glass. (Help me out here, somebody). Kee Auto Tops has a raw cut edge on the material where it transitions from vinyl to glass (edge is not folded).
+Sierra appears to glue their glass to a folded edge of material, resulting in a transition from fabric to glass that doesn’t have any plastic trim piece. The glass is recessed below the surface of the fabric by the thickness of the folded fabric. (2026 update: Robbins, Sierra, DiamondMall and GAHH are now ALL using the “perma-lok” system). I don’t have a measurement of the Sierra exposed glass. Kee Auto Tops has a raw cut edge on the material where it transitions from vinyl to glass (edge is not folded).
 
 #### Color choices
 
