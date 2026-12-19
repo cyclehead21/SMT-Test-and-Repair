@@ -57,7 +57,7 @@ Haartz “twill grain” vinyl
 
 #### Stitching
 
-There are differences in construction (i.e., heat bonded/melted vs stitched seams). All of the American manufactured tops I’ve seen use 100% heat bonded seems on the upper surfaces of the top, and limit exposed stitching to the rear glass area only.  The stitching on American tops is limited to non-critical seams that will not cause the top to split open and leak if they fail.  Chinese tops (some? all?) have exposed stitched seams throughout the top. Stitched seams are not as durable as UV degradation rots the thread, and lets the seam come apart.  
+There are differences in construction (i.e., heat bonded/melted vs stitched seams). All of the American manufactured tops I’ve seen use 100% heat bonded seems on the "deck seams" (upper surfaces of the top), and limit exposed stitching to the rear glass area only.  The stitching on American tops is limited to non-critical seams that will not cause the top to split open and leak if they fail.  Chinese tops (some? all?) have exposed stitched seams throughout the top. Stitched seams are not as durable as UV degradation rots the thread, and lets the seam come apart.  
 
 #### Rear Glass Manufacture
 
