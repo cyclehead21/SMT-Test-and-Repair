@@ -57,15 +57,15 @@ Haartz “twill grain” vinyl
 
 #### Stitching
 
-There are differences in construction (i.e., heat bonded/melted vs stitched seams). All of the American manufactured tops I’ve seen use 100% heat bonded seems on the "deck seams" (upper surfaces of the top), and limit exposed stitching to the rear glass area only.  The stitching on American tops is limited to non-critical seams that will not cause the top to split open and leak if they fail.  Chinese tops (some? all?) have exposed stitched seams throughout the top. Stitched seams are not as durable as UV degradation rots the thread, and lets the seam come apart.  
+There are differences in construction (i.e., heat bonded/melted vs stitched seams). All of the American manufactured tops I’ve seen use 100% heat bonded seams on the "deck seams" (upper surfaces of the top), and limit exposed stitching to the rear glass area only.  The stitching on American tops is limited to non-critical seams that will not cause the top to split open and leak if they fail.  Chinese tops (some? all?) have exposed stitched seams throughout the top. Stitched seams are not as durable as UV degradation rots the thread, and lets the seam come apart.  
 
 #### Rear Glass Manufacture
 
-Rear glass is manufactured by various companies. Toyota glass is made by Nippon Sheet Glass in Osaka, Japan. Robbins glass appears to be “Fuyao” manufactured by Fujian Yahnua Glass in Honglu, China. EZ-On seems to use different manufacturers, or perhaps changed suppliers in the past. I have one EZ-On top with glass made by Auto Temp in Batavia, Ohio - and another made by Fuyao in China. The cheap Chinese top I got failed to have any Department of Transportation (DOT) identification at all on the glass. Every single top made in America has this identification. I expect the Chinese glass has not passed DOT standards for shattering etc.
+Rear glass is manufactured by various companies. Toyota glass is made by Nippon Sheet Glass in Osaka, Japan. Robbins glass appears to be “Fuyao” manufactured by Fujian Yahnua Glass in Honglu, China. EZ-On appears to use different manufacturers, or perhaps changed suppliers in the past. I have one EZ-On top with glass made by Auto Temp in Batavia, Ohio - and another made by Fuyao in China. The cheap Chinese top I got failed to have any Department of Transportation (DOT) identification at all on the glass. Every single top made in America has this identification. I expect the Chinese glass has not passed DOT standards for shattering etc.
 
 #### Rear Glass Design
 
-Variations in rear glass include the heater strip styles, and the black “masking” paint applied to the interior surface. Robbins has the black masking strip, fading to black dots. EZ-On seems to use glass without any edge strip painted on the interior. Heater strips and their header bars are visible on factory glass and EZ-On tops. Robbins tops have the header bars hidden behind the black masking paint.
+Variations in rear glass include the heater strip styles, and the black “masking” paint applied to the interior surface. Robbins has the black masking strip, fading to black dots. EZ-On appears to use glass without any edge strip painted on the interior. Heater strips and their header bars are visible on factory glass and EZ-On tops. Robbins tops have the header bars hidden behind the black masking paint.
 
 #### Rear Glass Installation
 
