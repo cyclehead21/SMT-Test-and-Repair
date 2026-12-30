@@ -47,7 +47,7 @@ I have heard of other Spyder owners installing a clutch, and finding that the SM
 
 One resolved the problem by adding a washer under the clutch fork pivot inside the bell housing. (This requires removing the transmission a second time!)
 
-Another resolved the problem by adding a bent washer between the clutch cable fitting and the clutch fork. An easy modification of the clutch fork is too close to the GSA)
+Another resolved the problem by adding a bent washer between the clutch cable fitting and the clutch fork. An easy modification if the clutch fork is too far from the GSA)
 
 ![Clutch Choices for SMT photo 1](../images/clutch-choices-for-smt/image1.jpg)
 
